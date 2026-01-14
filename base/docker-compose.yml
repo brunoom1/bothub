@@ -1,0 +1,18 @@
+version: '3.8'
+
+services:
+  web:
+    image: nginx:latest
+    ports:
+      - "80:80"
+
+  flux:
+    image: nodered/node-red
+
+  bot:
+    image: node:latest
+
+  workers:
+    image: node:latest
+
+  
